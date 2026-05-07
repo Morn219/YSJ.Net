@@ -1,0 +1,27 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="FTFWinForm.Properties" GeneratedClassName="Settings1">
+  <Profiles />
+  <Settings>
+    <Setting Name="P2PServerHost" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="P2PServerPublic" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="P2PServerPort" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">21921</Value>
+    </Setting>
+    <Setting Name="P2PLinkServerPort" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">21922</Value>
+    </Setting>
+    <Setting Name="DbPath" Type="System.String" Scope="User">
+      <Value Profile="(Default)">FTFPoint.db</Value>
+    </Setting>
+    <Setting Name="FilePath" Type="System.String" Scope="User">
+      <Value Profile="(Default)">FTFFiles\</Value>
+    </Setting>
+    <Setting Name="TURNPort" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">21923</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

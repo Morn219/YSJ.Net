@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="CreateRSAEncryptedKeyFile/CreateRSAEncryptedKeyFile.csproj" Id="cf694002-9417-4abb-aaa0-8974898b40fd" />
+  <Project Path="FTFLinkerServer/FTFLinkerServer.csproj" Id="f3ade66b-c592-48b8-8fbe-181e64f61f6b" />
+  <Project Path="FTFWinForm/FTFWinForm.csproj" Id="dc9882d6-8e5d-48fc-88d5-91e819aaa18b" />
+  <Project Path="YSJ.Chat/YSJ.Chat.csproj" Id="ed5ac0bb-fc64-4fc6-963e-bd4dd1e5b55a" />
+  <Project Path="YSJ.Net.P2P/YSJ.Net.P2P.csproj" />
+  <Project Path="YSJ.Net/YSJ.Net.csproj" />
+</Solution>
